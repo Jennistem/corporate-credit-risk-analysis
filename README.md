@@ -34,7 +34,7 @@ Python · Pandas · NumPy · Scikit-learn · SciPy · Matplotlib · Seaborn · J
 
 - [x] Research design and experimental protocol
 - [x] Environment and dataset preparation
-- [ ] Exploratory data analysis
+- [x] Exploratory data analysis
 - [ ] Predictive modelling and validation
 - [ ] Cost-sensitive decision analysis
 - [ ] Results and findings
