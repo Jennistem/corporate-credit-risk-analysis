@@ -242,3 +242,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local experiment checkpoints
+results/validation/experiment_checkpoint*.joblib
+results/validation/experiment_checkpoint*.tmp
