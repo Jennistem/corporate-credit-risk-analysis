@@ -83,11 +83,15 @@ $$
 G=1-\sum_{k=1}^{K}p_k^2
 $$
 
-Candidate splits are evaluated by their weighted reduction in impurity:
+For class-weighted trees, $p_k$ represents the weighted proportion of observations belonging to class $k$ within a node.
+
+Candidate splits are evaluated by their local weighted reduction in impurity:
 
 $$
 \Delta G=G_P-\frac{n_L}{n_P}G_L-\frac{n_R}{n_P}G_R
 $$
+
+Here, $P$, $L$, and $R$ denote the parent, left child, and right child nodes, respectively. The quantities $n_P$, $n_L$, and $n_R$ represent the total effective sample weights within the corresponding nodes.
 
 The ensemble prediction score is obtained by averaging tree-level class probability estimates:
 

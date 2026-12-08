@@ -8,7 +8,7 @@ A Python-based quantitative research project investigating corporate bankruptcy 
 
 Predictive accuracy alone does not necessarily translate into better financial decisions.
 
-This project investigates how class imbalance, model reliability, asymmetric misclassification costs, and operational constraints influence corporate risk screening strategies.
+This project investigates how class imbalance, model reliability, asymmetric misclassification costs, and operational trade-offs influence corporate risk screening strategies.
 
 The analysis integrates three complementary areas:
 
