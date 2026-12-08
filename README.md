@@ -36,5 +36,5 @@ Python · Pandas · NumPy · Scikit-learn · SciPy · Matplotlib · Seaborn · J
 - [x] Environment and dataset preparation
 - [x] Exploratory data analysis
 - [x] Predictive modelling and validation
-- [ ] Cost-sensitive decision analysis
+- [x] Cost-sensitive decision analysis
 - [ ] Results and findings
