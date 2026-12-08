@@ -31,14 +31,14 @@ Pearson correlation measures linear association:
 
 $$
 r_{XY}=
-\frac{\operatorname{Cov}(X,Y)}
+\frac{\mathrm{Cov}(X,Y)}
 {\sigma_X\sigma_Y}
 $$
 
 Spearman correlation measures monotonic association through ranked observations:
 
 $$
-\rho_s=\operatorname{Corr}(\operatorname{rank}(X),\operatorname{rank}(Y))
+\rho_s=\mathrm{Corr}(\mathrm{rank}(X),\mathrm{rank}(Y))
 $$
 
 Both measures are used to examine relationships and potential redundancy among financial predictors. Correlation does not establish causation.
