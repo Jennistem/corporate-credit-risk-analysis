@@ -206,3 +206,9 @@ Generated tables and visualizations are available in the [results directory](res
 - Independent external validation is required before practical deployment.
 
 This project is intended as a reproducible analytical research study rather than a production-grade or regulatory credit risk model.
+
+## License
+
+The source code and original project documentation are licensed under the [MIT License](LICENSE).
+
+The underlying dataset is separately licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See [Dataset Documentation](data/README.md) for attribution and licensing details.
