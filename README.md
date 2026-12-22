@@ -1,10 +1,44 @@
-# Corporate Credit Risk Analysis
+ <h1 align="center">Corporate Credit Risk Analysis</h1>
 
-**Machine Learning · Statistical Validation · Decision Optimization**
+<p align="center">
+  Machine Learning · Statistical Validation · Cost-Sensitive Decision Making
+</p>
 
-A quantitative research project exploring how financial institutions can use historical corporate financial data, machine learning, and statistical analysis to identify financially distressed companies and make more cost-effective risk screening decisions.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+  <img src="https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white" alt="Jupyter">
+  <img src="https://img.shields.io/badge/License-MIT-2EA44F" alt="MIT License">
+</p>
 
-## 1. Project Overview
+<p align="center">
+  <strong>English</strong> |
+  <a href="README.zh-CN.md">简体中文</a>
+</p>
+
+---
+
+A quantitative research project exploring how corporate financial data can support bankruptcy risk prediction and cost-effective screening decisions.
+
+## Table of Contents
+
+- [Project Overview](#project-overview)
+- [Business Problem](#business-problem)
+- [Analytical Framework](#analytical-framework)
+- [Dataset](#dataset)
+- [Key Findings and Business Implications](#key-findings-and-business-implications)
+- [Methodology](#methodology)
+- [Predictive Performance](#predictive-performance)
+- [Economic Decision Analysis](#economic-decision-analysis)
+- [Technical Stack](#technical-stack)
+- [Repository Structure](#repository-structure)
+- [Reproducibility](#reproducibility)
+- [Documentation](#documentation)
+- [Limitations](#limitations)
+- [License](#license)
+
+
+## Project Overview
 
 Financial institutions need to assess the financial health of corporate borrowers before making lending and risk management decisions. However, identifying potentially distressed companies is challenging, particularly when bankruptcy is a relatively rare event.
 
@@ -16,7 +50,7 @@ This project develops a reproducible analytical framework that goes beyond conve
 
 Rather than simply identifying the model with the highest predictive accuracy, the project investigates how statistical evidence can be translated into economically meaningful decisions.
 
-## 2. Business Problem
+## Business Problem
 
 ### The Cost of Incorrect Risk Assessment
 
@@ -43,7 +77,7 @@ This illustrates why conventional accuracy is insufficient for evaluating financ
 
 The central challenge is therefore to balance predictive performance, statistical reliability, and the economic consequences of incorrect decisions.
 
-## 3. Analytical Framework
+## Analytical Framework
 
 The project transforms historical corporate financial data into predictive assessments, statistically evaluated model comparisons, and cost-sensitive screening recommendations.
 
@@ -75,7 +109,7 @@ The analytical workflow consists of three main stages:
 
 The final outputs include comparative model evaluations, statistical confidence intervals, economic sensitivity analyses, and business-oriented risk screening recommendations.
 
-## 4. Dataset
+## Dataset
 
 [Taiwanese Bankruptcy Prediction — UCI Machine Learning Repository](https://doi.org/10.24432/C5004D)
 
@@ -95,15 +129,15 @@ Corporate bankruptcy is used as an observable proxy for severe financial distres
 
 See [Dataset Documentation](data/README.md) for data provenance, attribution, and limitations.
 
-## 5. Key Findings and Business Implications
+## Key Findings and Business Implications
 
-### 5.1 High Accuracy Does Not Guarantee Effective Risk Detection
+### High Accuracy Does Not Guarantee Effective Risk Detection
 
 The majority-class baseline achieves 96.77% accuracy but fails to identify any bankrupt companies.
 
 Models should therefore be evaluated using metrics that account for rare-event detection rather than relying on overall accuracy alone.
 
-### 5.2 More Advanced Models Can Improve Risk Identification
+### More Advanced Models Can Improve Risk Identification
 
 Tuned Random Forest achieves the strongest overall predictive performance among the evaluated models, with a mean Average Precision of 0.4458 and ROC AUC of 0.9422.
 
@@ -111,7 +145,7 @@ Hyperparameter tuning improves Random Forest's mean Average Precision by approxi
 
 This suggests that model selection and optimization can improve the ability to distinguish financially distressed companies from non-bankrupt companies.
 
-### 5.3 Screening Strategies Should Reflect Economic Priorities
+### Screening Strategies Should Reflect Economic Priorities
 
 Tuned Random Forest achieves the lowest observed mean economic cost in five of six hypothetical cost scenarios.
 
@@ -128,7 +162,7 @@ These results illustrate the trade-off between identifying more financially dist
 
 The reported savings are based on hypothetical misclassification costs, not realized financial savings.
 
-### 5.4 Better Predictions Do Not Necessarily Produce Better Financial Decisions
+### Better Predictions Do Not Necessarily Produce Better Financial Decisions
 
 Although Random Forest hyperparameter tuning improves predictive performance, its incremental economic benefit remains statistically uncertain across the evaluated cost scenarios.
 
@@ -136,7 +170,7 @@ Although Random Forest hyperparameter tuning improves predictive performance, it
 
 Financial risk models should therefore be evaluated not only by their predictive capabilities but also by the reliability and economic consequences of the decisions they support.
 
-## 6. Methodology
+## Methodology
 
 ### Model Selection
 
@@ -171,7 +205,7 @@ Repeated cross-validation and paired statistical comparisons are used to assess 
 
 See the [Experimental Protocol](docs/experimental-protocol.md) and [Mathematical Methodology](docs/mathematical-methodology.md) for detailed methodological specifications.
 
-## 7. Predictive Performance
+## Predictive Performance
 
 Mean performance across 15 outer cross-validation partitions:
 
@@ -201,7 +235,7 @@ Approximate corrected confidence intervals are used to evaluate paired differenc
 
 These comparisons distinguish observed improvements from improvements supported by statistical evidence.
 
-## 8. Economic Decision Analysis
+## Economic Decision Analysis
 
 ### From Predictions to Screening Decisions
 
@@ -255,7 +289,7 @@ This distinction highlights the importance of evaluating predictive performance,
 
 See [Research Findings](docs/research-findings.md) for detailed results, economic interpretations, and recommendations.
 
-## 9. Technical Stack
+## Technical Stack
 
 | Category | Technologies |
 |---|---|
@@ -271,7 +305,7 @@ See [Research Findings](docs/research-findings.md) for detailed results, economi
 
 Preliminary experiments were conducted using Microsoft Azure Machine Learning. The extended analytical workflow is local-first and does not require paid cloud infrastructure.
 
-## 10. Repository Structure
+## Repository Structure
 
 ```text
 corporate-credit-risk-analysis/
@@ -297,7 +331,7 @@ corporate-credit-risk-analysis/
 └── README.md
 ```
 
-## 11. Reproducibility
+## Reproducibility
 
 Python 3.11 is recommended.
 
@@ -352,7 +386,7 @@ Notebook 03 uses the experimental outputs generated by Notebook 02.
 
 Generated tables and visualizations are available in the [results directory](results/).
 
-## 12. Documentation
+## Documentation
 
 | Document | Description |
 |---|---|
@@ -362,7 +396,7 @@ Generated tables and visualizations are available in the [results directory](res
 | [Mathematical Methodology](docs/mathematical-methodology.md) | Mathematical formulations and statistical foundations |
 | [Dataset Documentation](data/README.md) | Data provenance, attribution, and limitations |
 
-## 13. Limitations
+## Limitations
 
 - The dataset represents historical Taiwanese companies and may not generalize to contemporary lending portfolios.
 - Corporate bankruptcy is used as a proxy for severe financial distress rather than a comprehensive definition of credit default.
